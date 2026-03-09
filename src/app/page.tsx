@@ -33,7 +33,7 @@ export default function LandingPage() {
       borderRadius="pill"
       contentWidth="mediumSmall"
       sizing="mediumLargeSizeMediumTitles"
-      background="grid"
+      background="circleGradient"
       cardStyle="outline"
       primaryButtonStyle="primary-glow"
       secondaryButtonStyle="radial-glow"
@@ -61,7 +61,7 @@ export default function LandingPage() {
           tag="Traditional Healing"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background={{ variant: "grid" }}
+          background={{ variant: "animated-grid" }}
           imageSrc="http://img.b2bpic.net/free-photo/close-up-woman-doing-foot-massage-spa_1150-3096.jpg"
           imageAlt="Traditional Javanese reflexology healing practice"
           buttons={[
